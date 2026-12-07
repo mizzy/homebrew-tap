@@ -1,23 +1,23 @@
 class Peitho < Formula
   desc "HTML-native presentation tool with Markdown as the source of truth"
   homepage "https://github.com/mizzy/peitho"
-  version "1.52.0"
+  version "1.52.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mizzy/peitho/releases/download/v1.52.0/peitho-v1.52.0-aarch64-apple-darwin.tar.gz"
-      sha256 "bea97195238120e2f603a0752bd8c03839e8196041f990bceee5f92dff53dee9"
+      url "https://github.com/mizzy/peitho/releases/download/v1.52.1/peitho-v1.52.1-aarch64-apple-darwin.tar.gz"
+      sha256 "f71b76d4911a9e05766a2741da9df5e664bf43b23a36dfd61db0da7711650d94"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mizzy/peitho/releases/download/v1.52.0/peitho-v1.52.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0b2ee237b28dcf88ac930b1cca0e1151bb6d646aa89dec4f7a1dbd1f76e054a5"
+      url "https://github.com/mizzy/peitho/releases/download/v1.52.1/peitho-v1.52.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8b84b77147163ac6b4c371372bcca7ecfbf4cb3f38950ef5304e0b04a36edf94"
     else
-      url "https://github.com/mizzy/peitho/releases/download/v1.52.0/peitho-v1.52.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a8b6cc4a3944860e6a3f1e1c5172f6f2c72663a1022e6c4a32deaba52cfaf7df"
+      url "https://github.com/mizzy/peitho/releases/download/v1.52.1/peitho-v1.52.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "998f221de61fbd7322d270d4947c0356b33ec2de8a1f55a9754ae3356b11cfe8"
     end
   end
 
